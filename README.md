@@ -14,5 +14,3 @@ The server sets a `Step` attribute on the kitchen (Grill → Cook → Flip → C
 ## Requirements
 To run it, the place also needs `ReplicatedStorage.Config`, `ReplicatedStorage.BurgerB2Data`, the models in `ReplicatedStorage.BurgerB2`, and the server module that sets the steps.
 
-## Credits
-Written with help from AI (Claude).
