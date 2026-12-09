@@ -1,6 +1,8 @@
 
 
-Uploading tt-v3b burger grill (take 2).mp4…
+
+https://github.com/user-attachments/assets/c0f6180f-2cc9-46b1-8846-504d163c2eed
+
 
 # Galley Burger – Don't Crash the Plane!
 
